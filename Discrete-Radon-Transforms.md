@@ -14,3 +14,25 @@ This means that placing a number of slices at different angles slowly fills 2D F
 In much the same way the FT has a slice theorem as above, the discrete Fourier transform (DFT) has an equivalent theorem called the discrete Fourier slice theorem (FST). However, just as discretising and band-limiting the FT results in a periodic discrete Fourier space, the same occurs for the slice theorem. The discrete FST states that the (DFT of the) discrete periodic projection of a band-limited function f is actually a discrete periodic slice of the 2D DFT. This may seem complicated, but it merely means that we have periodic boundary conditions in our space/image. The DRT is simply the set of discrete periodic projections analogous to the convention RT. Most importantly though, the discrete nature means that we no longer require infinite number of projections anymore, we only need a finite number, which ends up drastically simplifying things! The example of how the fast version of the DRT can be computed is given below.
 
 [[https://github.com/shakes76/ChaoS/blob/master/figs/flowchart_dfst.png]]
+
+## Further reading
+Group theoretic formulation of the DRT
+```
+Matúš, F. & Flusser, J. Image Representation via a Finite Radon Transform Pattern Analysis and Machine Intelligence, IEEE Transactions on, 1993, 15, 996-1006
+```
+Circulant formulation of the DRT
+```
+Chandra, S. S. & Svalbe, I. Exact image representation via a number-theoretic Radon transform IET Computer Vision, 2014, 8, 338-346
+```
+Generalisation of the DRT to 2^n image sizes
+```
+Hsung, TaiChiu.; Lun, D. P.K. & Siu, Wan-Chi. The discrete periodic Radon transform Signal Processing, IEEE Transactions on, 1996, 44, 2651-2657
+```
+Other formulations:
+In Russian
+```
+Article (Grigoryan1986) Grigoryan, A. M. New algorithms for calculating the discrete Fourier transforms J. Vichislit. Matem. i Mat. Fiziki, 1986, 25, 1407-1412
+```
+```
+Gertner, I. A new efficient algorithm to compute the two-dimensional discrete Fourier transform Acoustics, Speech and Signal Processing, IEEE Transactions on, 1988, 36, 1036-105
+```
