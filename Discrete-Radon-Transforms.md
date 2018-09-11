@@ -5,5 +5,7 @@ The Radon transform (RT) is an important mathematical concept used to make devic
 
 ## Slice Theorem
 The reconstruction of the RT, i.e. the process of recovering the 2D function f from its 1D projections, utilises an important property of the 2D Fourier transform (FT). The property is know as the slice theorem (or central projection theorem) and it states that the (FT of the) projection of f (at angle theta) is actually a slice of the 2D FT (at angle theta + 90 degrees), see figure below. 
-![Slice Theorem](figs/fst.png)
+
+![Slice Theorem](https://github.com/shakes76ChaoS/figs/fst.png)
+
 This means that placing a number of slices at different angles slowly fills 2D FT space. If an very large number (theoretically an infinite number) is placed into 2D FT, the space should filled up and the function f recovered directly via the 2D inverse FT.
