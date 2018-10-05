@@ -2,7 +2,7 @@ Welcome to the Chaotic Sensing (ChaoS) wiki!
 
 In these series of pages, we will try and cover the many aspects of ChaoS that make it tick. These include how discrete Radon transforms (DRT) work, what the finite maximum likelihood expectation maximization (fMLEM) does and how fractals make it all happen.
 
-We will also summarise the different important works related to ChaoS as a supplement to our [IEEE Trans. on Imag. Proc. paper](https://doi.org/10.1109/TIP.2018.2864918).
+We will also summarise the different important works related to ChaoS as a supplement to our [IEEE Trans. on Imag. Proc. paper](https://doi.org/10.1109/TIP.2018.2864918). See the [slides of the work](https://github.com/shakes76/ChaoS/blob/master/docs/math_seminar.pdf) recently presented by Dr. Chandra at UQ.
 
 The main components of ChaoS are the following:
 * [Discrete Radon transform (DRT) and its resulting discrete Fourier slice theorem (FST)](https://github.com/shakes76/ChaoS/wiki/Discrete-Radon-Transforms)
